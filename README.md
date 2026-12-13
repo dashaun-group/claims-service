@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dashaun-group/claims-service/badge)](https://scorecard.dev/viewer/?uri=github.com/dashaun-group/claims-service) [![CodeQL](https://github.com/dashaun-group/claims-service/actions/workflows/codeql.yml/badge.svg)](https://github.com/dashaun-group/claims-service/actions/workflows/codeql.yml) [![Known Vulnerabilities](https://snyk.io/test/github/dashaun-group/claims-service/badge.svg)](https://snyk.io/test/github/dashaun-group/claims-service) [![Security Policy](https://img.shields.io/badge/Security-Policy-blue?logo=github)](https://github.com/dashaun-group/claims-service/security/policy)
+
 claims-service: Claims intake and tracking.
 
 Part of the demo platform: Java 8, Spring Boot 2.7.0, Spring Cloud 2021.0.3.
