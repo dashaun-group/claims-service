@@ -15,7 +15,7 @@
     <name>claims-service</name>
     <description>Claims intake and tracking</description>
     <properties>
-        <java.version>11</java.version>
+        <java.version>17</java.version>
     </properties>
     <dependencyManagement>
         <dependencies>
